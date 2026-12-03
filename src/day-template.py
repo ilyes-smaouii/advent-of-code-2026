@@ -1,0 +1,8 @@
+import sys
+import os
+sys.path.append(os.path.abspath("../lib/py-common"))
+import helpers as hlp
+
+input_lines = hlp.get_file_content_as_lines("../inputs/day-nn.txt")
+input = hlp.get_file_content_raw("../inputs/day-nn.txt")
+test_input = """"""

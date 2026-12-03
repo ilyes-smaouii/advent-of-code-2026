@@ -1,0 +1,6 @@
+[submodule "lib/cpp-common"]
+	path = lib/cpp-common
+	url = https://github.com/ilyes-smaouii/cpp-common.git
+[submodule "lib/py-common"]
+	path = lib/py-common
+	url = https://github.com/ilyes-smaouii/py-common.git
