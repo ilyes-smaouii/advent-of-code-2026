@@ -14,20 +14,6 @@ test_input = """#####
 #####"""
 test_input_lines = hlp.raw_to_lines(test_input)
 
-class Rectangle() :
-  def __init__(self, p1, p2) :
-    x1, y1 = p1
-    x2, y2 = p2
-    self.p1 = min(x1, x2), min(y1, y2)
-    self.p2 = max(x1, x2), max(y1, y2)
-  def __init__(self, x1, y1, x2, y2) :
-    self.p1 = min(x1, x2), min(y1, y2)
-    self.p2 = max(x1, x2), max(y1, y2)
-  def __str__(self) :
-    return f"({self.p1[0]}, {self.p1[1]}) -> ({self.p2[0]}, {self.p2[1]})"
-  def __hash__(self) :
-    return hash((self.p1, self.p2))
-
 def get_trees_set(lines) :
   trees_set = set()
   for y in range(len(lines)) :
@@ -47,7 +33,7 @@ def get_squares(trees_set) :
       x2, y2 = tree_2
       if (x1 < x2) and (y1 < y2) and ((x2 - x1) == (y2 - y1)) :
         if get_four_corners(tree_1, tree_2).issubset(trees_set) :
-          squares_set.add(Rectangle(tree_1[0], tree_1[1], tree_2[0], tree_2[1]))
+          squares_set.add((tree_1[0], tree_1[1], tree_2[0], tree_2[1]))
   return squares_set
 
 t = get_trees_set(input_lines)

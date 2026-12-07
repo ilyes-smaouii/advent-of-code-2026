@@ -22,3 +22,15 @@ I read Day 5's instructions, but right now I think I'll just go back to sleep, a
 [02h18]
 Just did Day 5 (fancy microwaves and buttons). Was surprisingly straightforward, although the code was a bit longer what I would've liked.
 Will try to do Day 6 tomorrow.
+[15h33]
+Just read the instructions for Day 6. It's starting to get a little complex, and I'm just at Part 1.
+[16h37]
+I've done Part 1, have read instructions for Part 2, and have tought about it for a bit, and I don't see a clear solution yet. I think I could use the outer layer to determine the positions of the lights relative to one another, and then the layer right "under" it, then the one under it, etc. \
+That should allow me to determine all lights' positions relative to one another, and then maybe I could matrix math to rotate the grid to match the given coordinates ?
+This is a vague outline, but I don't have specific details in mind for how to implement it yet. Maybe I'll leave it for later, I have other things to do.
+
+## 2026-12-07
+[00h34]
+Spent some time thinking about it throughout the day, and I think I have a solution, but it seems like an absolute nightmare to implement.
+[03h46]
+Finally found a solution. Will clean up the code later.
